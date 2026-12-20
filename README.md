@@ -5,7 +5,7 @@ I'm a 5th-year Computer Science student at **Drexel University** (graduating Jun
 ---
 
 ### 🔗 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/[your-linkedin-handle]/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sue-w-3037671bb/)
 [![Email](https://img.shields.io/badge/Email-suewulin12%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:suewulin12@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-4A86E8?style=for-the-badge&logo=netlify&logoColor=white)](https://resilient-marshmallow-d5a404.netlify.app/#contact)
 
